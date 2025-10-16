@@ -1,0 +1,7 @@
+2025-10-16 21:19:25 INFO  testcases.TC_Login - ===== Starting Test Setup =====
+2025-10-16 21:45:12 INFO  testcases.TC_Login - ===== Starting Test Setup =====
+2025-10-16 21:45:19 INFO  testcases.Testbase - Starting Account Registration Test
+2025-10-16 21:45:20 INFO  testcases.Testbase - ===== Ending Test Execution =====
+2025-10-16 21:59:30 INFO  testcases.TC_Login - ===== Starting Test Setup =====
+2025-10-16 21:59:38 INFO  testcases.Testbase - Starting Login Test
+2025-10-16 21:59:39 INFO  testcases.Testbase - ===== Ending Test Execution =====
